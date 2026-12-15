@@ -1257,6 +1257,9 @@ h2.timeline-title {
   max-width: 92%;
 }
 .pd-figure-pair .pd-figure-block { flex: 1; min-width: 0; margin: 0; }
+.pd-figure-pair--phones { max-width: 520px; }
+/* Phone screen recordings are cropped to the screen. Round the corners to match its curve. */
+.pd-figure-pair.pd-figure-pair--phones video { border-radius: 11% / 5%; background: transparent; }
 .pd-figure-pair img, .pd-figure-pair video {
   width: 100%;
   border-radius: 10px;
@@ -1265,6 +1268,7 @@ h2.timeline-title {
 }
 @media (max-width: 700px) {
   .pd-figure-pair { flex-direction: column; max-width: 100%; }
+  .pd-figure-pair--phones { max-width: 320px; }
   .pd-figure { max-width: 100%; }
 }
 
@@ -2440,4 +2444,15 @@ h2.timeline-title {
   .pd-voice { padding-left: 2.2rem; }
   .pd-voice::before { font-size: 3.2rem; }
   .pd-voice p { font-size: 1.05rem; }
+}
+
+/* Highlighter pen effect for key phrases in case studies */
+.pd-mark {
+  color: inherit;
+  background: linear-gradient(to top, var(--highlight) 0 70%, transparent 70%);
+  padding: 0 0.12em;
+  margin: 0 -0.04em;
+  border-radius: 0.15em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }

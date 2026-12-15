@@ -16,10 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="js/theme.js?v=2"></script>
-  <link rel="stylesheet" href="css/base.css?v=1781901800">
+  <link rel="stylesheet" href="css/base.css?v=1781902400">
   <link rel="stylesheet" href="css/nav.css?v=1781768619">
   <link rel="stylesheet" href="css/cursor.css?v=1781900000">
-  <link rel="stylesheet" href="css/pages.css?v=1781901700">
+  <link rel="stylesheet" href="css/pages.css?v=1781902900">
   <link rel="stylesheet" href="css/feedback.css?v=1781900007">
 </head>
 <body>
@@ -90,7 +90,6 @@
         </div>
       </div>
       <div class="project-detail-desc" id="pd-desc"></div>
-      <div class="work-card-tags" id="pd-tags"></div>
       <div class="project-detail-footer">
         <a class="project-detail-back" href="work.html">
           <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -286,7 +285,6 @@
     document.title = card.dataset.title + ' — Sojin Oh';
     document.getElementById('pd-title').textContent   = card.dataset.title;
     document.getElementById('pd-context').textContent = card.dataset.context;
-    document.getElementById('pd-tags').innerHTML      = card.querySelector('.work-card-tags').innerHTML;
 
     const pdDesc = document.getElementById('pd-desc');
     mountProjectDesc(pdDesc, card);

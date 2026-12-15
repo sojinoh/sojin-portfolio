@@ -16,10 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="js/theme.js?v=2"></script>
-  <link rel="stylesheet" href="css/base.css?v=1781901800">
+  <link rel="stylesheet" href="css/base.css?v=1781902400">
   <link rel="stylesheet" href="css/nav.css?v=1781768619">
   <link rel="stylesheet" href="css/cursor.css?v=1781900000">
-  <link rel="stylesheet" href="css/pages.css?v=1781901700">
+  <link rel="stylesheet" href="css/pages.css?v=1781902900">
   <link rel="stylesheet" href="css/feedback.css?v=1781900007">
 </head>
 <body>
@@ -240,7 +240,6 @@
           </button>
         </div>
         <div class="project-detail-desc" id="gpd-desc"></div>
-        <div class="work-card-tags" id="gpd-tags"></div>
         <div class="project-detail-footer">
           <button class="project-detail-back" id="gpd-back">
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -394,15 +393,11 @@
   const gpdTitle     = document.getElementById('gpd-title');
   const gpdContext   = document.getElementById('gpd-context');
   const gpdDesc      = document.getElementById('gpd-desc');
-  const gpdTags      = document.getElementById('gpd-tags');
 
   function showBlurbDetail(card) {
     gpdTitle.textContent   = card.dataset.title;
     gpdContext.textContent = card.dataset.context;
     gpdDesc.innerHTML      = `<p>${card.dataset.blurb}</p>`;
-    gpdTags.innerHTML = card.dataset.tags
-      ? card.dataset.tags.split(',').map(t => `<span class="work-tag">${t.trim()}</span>`).join('')
-      : '';
     glanceGrid.classList.add('hidden');
     glanceSeeAll.classList.add('hidden');
     glanceDetail.classList.remove('hidden');

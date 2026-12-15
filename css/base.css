@@ -22,6 +22,7 @@
   --warn-text:    #92400E;
   --footer-bg:    #FFFFFF;
   --error:        #CC4444;
+  --highlight:    rgba(155, 111, 155, 0.28);
   color-scheme: light;
 }
 
@@ -53,6 +54,7 @@
     --warn-text:    #FBBF24;
     --footer-bg:    #0B1814;
     --error:        #F07070;
+    --highlight:    rgba(178, 140, 200, 0.30);
     color-scheme: dark;
   }
 }
@@ -81,6 +83,7 @@
   --warn-text:    #FBBF24;
   --footer-bg:    #0B1814;
   --error:        #F07070;
+  --highlight:    rgba(178, 140, 200, 0.30);
   color-scheme: dark;
 }
 
