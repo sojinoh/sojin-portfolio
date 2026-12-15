@@ -2737,3 +2737,16 @@ h2.timeline-title::before {
   opacity: 1;
   font-weight: 700;
 }
+
+/* ── Read time on case studies and About ─────────────────────────
+   Same row as At a Glance; filled in by js/read-time.js. */
+.glance-readtime[hidden] { display: none; }
+
+.pd-readtime {
+  margin: 0.8rem 0 0;
+}
+
+/* Under "My Journey So Far" on About, tucked close to the heading */
+.about-readtime {
+  margin: 0.2rem 0 0.9rem;
+}

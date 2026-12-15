@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="css/base.css?v=1781904300">
   <link rel="stylesheet" href="css/nav.css?v=1781768619">
   <link rel="stylesheet" href="css/cursor.css?v=1781900000">
-  <link rel="stylesheet" href="css/pages.css?v=1781906200">
+  <link rel="stylesheet" href="css/pages.css?v=1781906400">
   <link rel="stylesheet" href="css/feedback.css?v=1781903800">
 </head>
 <body>
@@ -86,6 +86,10 @@
               <span class="pd-repo-icon"></span>
               <span class="pd-repo-label">GitHub</span>
             </a>
+          </div>
+          <div class="glance-readtime pd-readtime" id="pd-readtime" hidden>
+            <svg class="glance-readtime-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.8V8l2.2 1.4"/></svg>
+            <span class="readtime-label"></span>
           </div>
         </div>
       </div>
@@ -231,6 +235,7 @@
 <script src="js/cursor.js"></script>
 <script src="js/project-detail.js?v=5"></script>
 <script src="js/chapter-rail.js?v=3"></script>
+<script src="js/read-time.js?v=2"></script>
 <script>
   const params = new URLSearchParams(window.location.search);
   const slug = params.get('slug');
@@ -292,6 +297,7 @@
 
     const pdDesc = document.getElementById('pd-desc');
     mountProjectDesc(pdDesc, card);
+    setReadTime(document.getElementById('pd-readtime'), pdDesc);
 
     const pdRepo = document.getElementById('pd-repo');
     if (card.dataset.repo) {
