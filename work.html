@@ -16,10 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="js/theme.js?v=2"></script>
-  <link rel="stylesheet" href="css/base.css?v=1781902400">
+  <link rel="stylesheet" href="css/base.css?v=1781903200">
   <link rel="stylesheet" href="css/nav.css?v=1781768619">
   <link rel="stylesheet" href="css/cursor.css?v=1781900000">
-  <link rel="stylesheet" href="css/pages.css?v=1781902900">
+  <link rel="stylesheet" href="css/pages.css?v=1781903600">
   <link rel="stylesheet" href="css/feedback.css?v=1781900007">
 </head>
 <body>
@@ -635,36 +635,192 @@
           </div>
         </div>
 
-        <div class="work-card" data-category="ux" data-year="2026" data-order="3" data-slug="transit" data-template="research" data-password="wip"
+        <div class="work-card" data-category="ux" data-year="2026" data-order="3" data-slug="transit" data-template="story"
              data-title="Why Seattle Riders Choose Public Transportation"
-             data-context="Graduate Qualitative Research · University of Washington · Oct - Dec 2026"
-             data-problem="How do people in Seattle make decisions about using public transit?"
-             data-problem-sub="A graduate qualitative research methods course at UW, fall 2026. I worked on a team, originating the research topic and leading development of the research question."
-             data-arg1-title="Originated and grounded the research topic in a real-world observation"
-             data-arg1-body="Pitched the study topic after observing a bus driver pull over mid-route twice to use the bathroom, which raised a broader question about what riders navigate that no one studies||Prepared three candidate research questions covering driver working conditions, rider switching behavior, and transit access, and disclosed to the team that I brainstormed them with Claude"
-             data-arg2-title="Developed the final research question through iterative refinement"
-             data-arg2-body="Noticed that cars are everyone's fallback, and reframed the question toward what keeps people on transit rather than why they leave, opening up richer research territory||Drafted the research question arguing that decisions covers trust, delays, and any other reasons that emerge from participants rather than forcing a frame||Cut experience from the final question because it overlapped with decisions and added vagueness. Let go of the driver focus when the team moved toward riders, noting driver factors could still surface through participant accounts"
-             data-arg3-title="Structured team synthesis and drove the question to closure"
-             data-arg3-body="Opened the Oct 15 sync by checking whether teammates needed more time to think, then eased concern about question format by framing the first draft as something to iterate on||Proposed grouping the team's ideas into rider, driver, and system/timing buckets, then set up a Miro board for sticky-note clustering||Advocated scoping to Seattle generally instead of UW students only, keeping the question open to a wider range of transit experiences, then prompted the team to submit"
-             data-answer=""
-             data-conclusion=""
-             data-impact="Research Question Locked|Oct 15, 2026||4 researchers||Next Up|Participant recruitment and interviews">
-          <div class="work-card-placeholder-box">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--muted)">
-              <rect x="3" y="11" width="18" height="11" rx="2"/>
-              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-            </svg>
-          </div>
+             data-context="Qualitative UX Research · University of Washington · Oct - Dec 2026">
+          <template class="work-card-story">
+
+            <div class="pd-section">
+              <div class="pd-divider"><span>The Short Version</span></div>
+              <div class="pd-section-body">
+                <p class="pd-problem-lead">On my daily bus commute, I kept watching the driver pull over mid-route to use the same hotel bathroom. It made me wonder about everything that goes into a single trip.</p>
+                <p class="pd-problem-sub">I pitched public transit as a topic in my graduate qualitative research class, and three classmates joined me. Together we asked one question. How do people in Seattle make decisions about using public transit?</p>
+                <p class="pd-problem-sub">Decisions happen in people's heads, so we watched riders at four busy transit spots for context, then interviewed people about their real trips, their phones, and two made-up scenarios that kept getting harder. <mark class="pd-mark">What we heard again and again was a need for control.</mark> Riders trusted what they could predict, and when transit let them down, they adjusted their routines instead of giving up on it.</p>
+                <p class="pd-problem-sub">Even people who owned cars wanted to ride public transit. The desire was already there. What riders needed was a system they could trust.</p>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Finding the question">
+              <div class="pd-divider"></div>
+              <div class="pd-section-body">
+                <h3 class="pd-chapter-title">From a bus driver's bathroom break to a research question</h3>
+                <p class="pd-problem-sub">Our class started by pitching research ideas. I pitched public transportation with a story from my own commute. The bus I rode every day would pull over mid-route so the driver could use the same hotel bathroom, and I'd started wondering what else riders and drivers deal with on a single trip that no one sees. Three classmates were curious too and joined me. Each of us had a different relationship with transit, from riding the Link every day to never having driven to sharing one car at home. That mix shaped our questions from the start. We put every question we had on a Miro board, split into drivers and riders.</p>
+                <figure class="pd-figure pd-figure-small"><img src="images/transit-miro-question.jpg" alt="Miro board with candidate research questions sorted into Driver and Rider columns"><figcaption class="pd-figure-caption">Our early questions, sorted by drivers and riders</figcaption></figure>
+                <p class="pd-problem-sub">Our questions ranged from how riders read real-time arrival info to why former riders start driving. But <mark class="pd-mark">underneath all of them was the same moment, deciding whether to take transit for a given trip.</mark> And that decision isn't always the same from one trip to the next.</p>
+                <p class="pd-problem-sub">So we centered our question on decisions. It let riders and non-riders tell us what mattered to them, whether that was time pressure, the weather, or something we hadn't thought of.</p>
+                <p class="pd-problem-sub">We broke it into three smaller questions.</p>
+                <div class="pd-steps">
+                  <div class="pd-step"><div class="pd-step-num">01</div><div class="pd-step-text"><span class="pd-fix-label">How do transit apps shape the decision?</span><span class="pd-fix-pair">Real-time arrival info and trip-planning apps like Google Maps and myORCA.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">02</div><div class="pd-step-text"><span class="pd-fix-label">What shifts someone toward or away from transit?</span><span class="pd-fix-pair">The experiences, good or bad, that change how people ride over time.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">03</div><div class="pd-step-text"><span class="pd-fix-label">What criteria decide a single trip?</span><span class="pd-fix-pair">What matters to people for a given trip, like the rain, a tight schedule, or a heavy suitcase.</span></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Why lived experience">
+              <div class="pd-divider"></div>
+              <div class="pd-section-body">
+                <h3 class="pd-chapter-title">Why lived experience</h3>
+                <p class="pd-problem-sub">Big transit surveys can tell you how many people ride and which reasons come up most often. But they show what people choose, not why. They can't show how one person weighs travel time against rain, cost, or a heavy bag on a Monday morning, or how someone who never rides thinks about transit at all.</p>
+                <p class="pd-problem-sub">So we used phenomenology, an approach built around people's lived experiences and how they make sense of them. <mark class="pd-mark">We cared less about how many people ride and more about what a decision feels like from the inside.</mark></p>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Watching first">
+              <div class="pd-divider"></div>
+              <div class="pd-section-body">
+                <h3 class="pd-chapter-title">Watching before asking</h3>
+                <p class="pd-problem-sub">Observation alone couldn't answer our questions, since a decision isn't something you can see. But it could show us the environment riders decide in, which helped us read interviews and write more realistic scenarios.</p>
+                <p class="pd-problem-sub">Each of us observed one site with a different mix of riders and modes. I took Westlake near Whole Foods, where the streetcar and buses meet. We each did one 30-minute session during weekday evening rush hour, when crowding and delays peak, and watched passively without talking to anyone.</p>
+                <div class="pd-steps">
+                  <div class="pd-step"><div class="pd-step-num">01</div><div class="pd-step-text"><span class="pd-fix-label">Environment</span><span class="pd-fix-pair">Layout, signage, lighting, seating, weather, and how crowded it was.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">02</div><div class="pd-step-text"><span class="pd-fix-label">Waiting</span><span class="pd-fix-pair">How often people checked arrival times and how, how they reacted to delays or full vehicles, and whether anyone gave up and left.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">03</div><div class="pd-step-text"><span class="pd-fix-label">Trip context</span><span class="pd-fix-pair">What people carried, whether they traveled alone or in groups, and signs of where they were headed.</span></div></div>
+                </div>
+                <div class="pd-image-grid pd-image-grid--even" style="--pd-grid-cols:2">
+                  <figure class="pd-image-grid-item"><img src="images/transit-obs-bellevue-sketch.jpg" alt="Hand-drawn site sketch of Bellevue Transit Center showing a pedestrian crossing, benches, trees, and where the observer stood"><figcaption>Observation site 1, Bellevue Transit Center (sketch)</figcaption></figure>
+                  <figure class="pd-image-grid-item"><img src="images/transit-obs-westlake-street.jpg" alt="Westlake near Whole Foods at evening rush hour, with a wet street, an arrival screen, and a Lime scooter"><figcaption>Observation site 2, Westlake near Whole Foods</figcaption></figure>
+                  <figure class="pd-image-grid-item"><img src="images/transit-obs-westlake-station.jpg" alt="Riders waiting on the light rail platform at Westlake Station"><figcaption>Observation site 3, Westlake Station</figcaption></figure>
+                  <figure class="pd-image-grid-item"><img src="images/transit-obs-udistrict.jpg" alt="People waiting on benches near a bus stop around U District Station"><figcaption>Observation site 4, Around U District Station</figcaption></figure>
+                </div>
+                <p class="pd-problem-sub">We wrote our own interpretations separately from what we directly saw, so our guesses wouldn't blur into the data.</p>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Asking three ways">
+              <div class="pd-divider"></div>
+              <div class="pd-section-body">
+                <h3 class="pd-chapter-title">Asking three ways</h3>
+                <p class="pd-problem-sub">We interviewed four people who had lived in the Seattle area for at least a month. We opened recruiting to non-riders too, since choosing not to ride is also a decision, but everyone we ended up interviewing rode transit at least some of the time. Our approach valued depth over a large sample, and our timeline was short, so we recruited through friends and family. Each interview ran 45 to 60 minutes, and each of us ran one, with a teammate taking notes.</p>
+                <div class="pd-steps">
+                  <div class="pd-step"><div class="pd-step-num">01</div><div class="pd-step-text"><span class="pd-fix-label">Semi-structured interview questions</span><span class="pd-fix-pair">About recent trips, how people first started riding here, and a time they planned to take transit but did something else. This let participants define what mattered before we did.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">02</div><div class="pd-step-text"><span class="pd-fix-label">Mobile media elicitation</span><span class="pd-fix-pair">Participants opened the apps they actually use to plan trips and talked us through a recent route, step by step. Instead of sharing their screen live, they took screenshots of each step as they described it and sent them to us after the interview.</span><figure class="pd-step-shot"><img src="images/transit-interview-apple-maps.jpg" alt="Apple Maps screenshot showing transit directions from Westlake to Capitol Hill, with a 20 minute light rail option"><figcaption>A screenshot from the interview I ran</figcaption></figure></div></div>
+                  <div class="pd-step"><div class="pd-step-num">03</div><div class="pd-step-text"><span class="pd-fix-label">Escalating vignettes</span><span class="pd-fix-pair">We walked participants through two made-up scenarios. In the first, they commute to work on a Monday morning with a flexible start time. In the second, they head to SeaTac for a weekday flight. Both started with a plan to take transit, and we kept adding pressure, like rain, more luggage, leaving late, or a delayed train, to find the moment someone would abandon the plan. Instead of reconstructing a past trip from memory, people reasoned through one in front of us.</span></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Where plans broke">
+              <div class="pd-divider"></div>
+              <div class="pd-section-body">
+                <h3 class="pd-chapter-title">How far people would stick with transit</h3>
+                <div class="pd-subhead">Scenario 1, the Monday commute</div>
+                <p class="pd-problem-sub">People stuck with transit almost no matter what. <mark class="pd-mark">Even when we offered free gas, parking, and tolls, all three participants who could drive still chose transit.</mark></p>
+                <blockquote class="pd-voice"><p>I'd rather not pay attention and just turn my mind off. On transit I can read, work, or browse instead of dealing with traffic.</p><cite>P2, asked what they'd do if driving were free (paraphrased)</cite></blockquote>
+                <div class="pd-subhead">Scenario 2, the flight out of SeaTac</div>
+                <p class="pd-problem-sub">This is where plans started to bend.</p>
+                <figure class="pd-chart" aria-label="What each participant said they would do as the airport scenario got harder">
+                  <figcaption class="pd-chart-title">Getting to a flight, as conditions got harder</figcaption>
+                  <div class="pd-chart-legend">
+                    <span><i class="pd-matrix-key pd-cell--transit"></i>Transit</span>
+                    <span><i class="pd-matrix-key pd-cell--mixed"></i>Rideshare to the station</span>
+                    <span><i class="pd-matrix-key pd-cell--off"></i>Left transit</span>
+                    <span><i class="pd-matrix-key pd-cell--depends"></i>Depends</span>
+                  </div>
+                  <table class="pd-matrix">
+                    <thead><tr><th scope="col"><span class="pd-sr">Condition</span></th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th></tr></thead>
+                    <tbody>
+                      <tr class="pd-matrix-group"><th colspan="5" scope="rowgroup">Weather</th></tr>
+                      <tr><th scope="row">Raining</th><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td></tr>
+                      <tr><th scope="row">Raining a lot</th><td><span class="pd-cell pd-cell--mixed"><span class="pd-sr">Rideshare to the station</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td></tr>
+                      <tr><th scope="row">Thunderstorm</th><td><span class="pd-cell pd-cell--mixed"><span class="pd-sr">Rideshare to the station</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td></tr>
+                      <tr class="pd-matrix-group"><th colspan="5" scope="rowgroup">Luggage</th></tr>
+                      <tr><th scope="row">1 suitcase</th><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td></tr>
+                      <tr><th scope="row">2 suitcases</th><td><span class="pd-cell pd-cell--mixed"><span class="pd-sr">Rideshare to the station</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--mixed"><span class="pd-sr">Rideshare to the station</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td></tr>
+                      <tr><th scope="row">3 suitcases</th><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td></tr>
+                      <tr class="pd-matrix-group"><th colspan="5" scope="rowgroup">Running late</th></tr>
+                      <tr><th scope="row">5 minutes late</th><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td></tr>
+                      <tr><th scope="row">30 minutes late</th><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--depends"><span class="pd-sr">Depends</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td></tr>
+                      <tr><th scope="row">Might miss the flight</th><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--depends"><span class="pd-sr">Depends</span></span></td></tr>
+                      <tr class="pd-matrix-group"><th colspan="5" scope="rowgroup">Train delays</th></tr>
+                      <tr><th scope="row">5 minutes</th><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td></tr>
+                      <tr><th scope="row">30 minutes</th><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--transit"><span class="pd-sr">Transit</span></span></td><td><span class="pd-cell pd-cell--depends"><span class="pd-sr">Depends</span></span></td></tr>
+                      <tr><th scope="row">No end in sight</th><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--off"><span class="pd-sr">Left transit</span></span></td><td><span class="pd-cell pd-cell--depends"><span class="pd-sr">Depends</span></span></td></tr>
+                    </tbody>
+                  </table>
+                  <p class="pd-chart-note">P4 doesn't drive and chose Uber for almost every airport condition.</p>
+                </figure>
+                <p class="pd-problem-sub">Bad weather and extra luggage rarely pushed people off transit entirely. Most kept the train and swapped only the first stretch, like taking a rideshare or bus to the station. What finally broke the plan was a pile of luggage or real uncertainty, like a delay with no end in sight or the chance of missing a flight.</p>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Making sense of it">
+              <div class="pd-divider"></div>
+              <div class="pd-section-body">
+                <h3 class="pd-chapter-title">Making sense of it</h3>
+                <p class="pd-problem-sub">After each of us ran one interview and one observation, we coded our own notes onto the Miro board. We first read each participant as one whole story, putting their interview answers, vignette choices, and app walkthrough side by side.</p>
+                <p class="pd-problem-sub">Sometimes what a participant told us didn't match what their app use or vignette choices showed. In the interview I ran, the participant listed four things they weigh when picking a route, from the number of transfers to how far they'd have to walk. But when we asked about the other routes on screen, they said they usually just take the first one, whichever leaves soonest. Maybe experience had taught them the first option is usually a good balance, or maybe a ride coming soon simply mattered more in the moment. We didn't treat gaps like this as contradictions. <mark class="pd-mark">They showed that the reasons people describe and the shortcuts they use in the moment aren't always the same.</mark></p>
+                <p class="pd-problem-sub">But the factors they named still mattered when a trip was less routine. In the vignettes, the same participant trusted the light rail far more than the bus. Yet when work was a mile from the last stop, they chose a single bus over the light rail plus a bus transfer. Avoiding a transfer, one of their four factors, outweighed their favorite mode.</p>
+                <p class="pd-problem-sub">Then we grouped interview and observation notes together into themes.</p>
+                <div class="pd-image-row">
+                  <figure class="pd-image-row-item"><img src="images/transit-miro-coding.jpg" alt="Miro board with color-coded sticky notes from interviews and observations"><figcaption>1. Coding interview and observation notes</figcaption></figure>
+                  <figure class="pd-image-row-item"><img src="images/transit-miro-grouping.jpg" alt="Miro board with sticky notes grouped under theme headers like weather, walking, and benefits of driving"><figcaption>2. Grouping notes into themes</figcaption></figure>
+                  <figure class="pd-image-row-item"><img src="images/transit-miro-themes.jpg" alt="Miro board with four final themes, each with its supporting sticky notes"><figcaption>3. Picking our four final themes</figcaption></figure>
+                </div>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Four themes">
+              <div class="pd-divider"></div>
+              <div class="pd-section-body">
+                <h3 class="pd-chapter-title">It comes down to control</h3>
+                <p class="pd-problem-sub">Four major themes came out of our synthesis.</p>
+                <div class="pd-steps">
+                  <div class="pd-step"><div class="pd-step-num">01</div><div class="pd-step-text"><span class="pd-fix-label">Riders choose what they can predict</span><span class="pd-fix-pair">Unpredictable experiences pushed people away from a mode. P2 trusted the light rail more than the bus because the bus lacked reliable real-time updates, and P3 described not feeling in control when transit was unpredictable.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">02</div><div class="pd-step-text"><span class="pd-fix-label">Cost and traffic beat the convenience of a car</span><span class="pd-fix-pair">All four participants brought up the expense of driving and how much they disliked traffic. Two of them owned cars and still often preferred transit.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">03</div><div class="pd-step-text"><span class="pd-fix-label">Transit works best mixed with other modes</span><span class="pd-fix-pair">At two of our sites, we saw people ride a Lime bike before or after the light rail or bus. P3 drives to the station and takes the light rail from there.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">04</div><div class="pd-step-text"><span class="pd-fix-label">Riders adapt instead of quitting</span><span class="pd-fix-pair">After bad experiences, people built strategies rather than giving up. P2 chooses a bus seat on purpose and switches light rail cars when needed. P1 checks several apps before planning a route.</span></div></div>
+                </div>
+                <p class="pd-problem-sub">Put together, a sense of control sat at the center of every decision. When the system didn't give riders predictability, they created it on their own, by mixing modes and building strategies. The desire to ride was already there. <mark class="pd-mark">Building trust, and supporting the strategies riders already use, could turn that desire into more rides.</mark></p>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Naming the limits">
+              <div class="pd-divider"></div>
+              <div class="pd-section-body">
+                <h3 class="pd-chapter-title">Naming the limits</h3>
+                <div class="pd-steps">
+                  <div class="pd-step"><div class="pd-step-num">01</div><div class="pd-step-text"><span class="pd-fix-label">A sample close to our own circles</span><span class="pd-fix-pair">We recruited through friends and family, so participants were likely similar to us in age, education, and comfort with technology. We may have missed riders with disabilities, people less comfortable with transit apps, and people with limited English, since every interview was in English.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">02</div><div class="pd-step-text"><span class="pd-fix-label">Subsidized fares</span><span class="pd-fix-pair">Many people in Seattle get discounted transit through school or work. That may explain why participants described transit so favorably, and the same preference may not hold for people paying full fare.</span></div></div>
+                  <div class="pd-step"><div class="pd-step-num">03</div><div class="pd-step-text"><span class="pd-fix-label">Imagined trips, not real ones</span><span class="pd-fix-pair">Vignettes capture what people say they would do, which can differ from what they actually do.</span></div></div>
+                </div>
+                <p class="pd-problem-sub">Together, these mean our findings are an in-depth account of one group of Seattle residents, not a picture of all riders.</p>
+                <p class="pd-problem-sub">With more time, we would talk with people who don't ride at all, to see where their decisions split from riders. We would also talk with bus operators, since so many rider frustrations involve the driver's side of the system, and with Seattle transit staff to see how their current work addresses the concerns riders raised with us.</p>
+              </div>
+            </div>
+
+            <div class="pd-section" data-chapter="Looking back">
+              <div class="pd-divider"><span>Looking Back</span></div>
+              <div class="pd-section-body">
+                <p class="pd-problem-lead">Our most useful findings came from looking at each decision from several angles, and listening closely to each person.</p>
+                <p class="pd-problem-sub"><mark class="pd-mark">Each method caught what the others missed.</mark> Interview questions told us what people believed about their own habits. The phone walkthroughs and vignettes showed what they actually did, and the gaps between the two were often where the most interesting findings were. Observation grounded it all in the stations where these decisions happen. No single method would have shown the full picture. Using all four together is what made those gaps visible.</p>
+                <p class="pd-problem-sub"><mark class="pd-mark">Lived experience reveals what surveys can't.</mark> A transit survey can rank reasons like cost and travel time. It would never have told us that one participant takes transit whenever drinking is involved, or that another decides whether to use a rideshare app based on how their stocks are doing. It wouldn't capture how deeply people hate sitting in traffic, or the small strategies riders build to keep riding. These individual stories, not the averages, explained each person's choices. With so many ways to get around, context shapes every decision. Numbers can tell transit agencies how many people ride, but only stories like these can tell them why, and what would keep them riding.</p>
+              </div>
+            </div>
+
+          </template>
+          <img class="work-card-image" src="images/transit-obs-udistrict.jpg" alt="People waiting on benches near a bus stop around U District Station in Seattle">
           <div class="work-card-body">
-            <div class="work-card-eyebrow">Qualitative Research Methods · UW · Oct - Dec 2026</div>
+            <div class="work-card-eyebrow">Qualitative UX Research · University of Washington · Oct - Dec 2026</div>
             <div class="work-card-info">
               <span class="work-card-title">Why Seattle Riders Choose Public Transportation</span>
             </div>
-            <p class="work-card-featured-desc">Graduate qualitative research on how people in Seattle make decisions about using public transit.</p>
+            <p class="work-card-featured-desc">We asked how people in Seattle decide whether to take transit. Observation, interviews, and escalating scenarios showed it comes down to control, and riders who lose it adapt instead of quitting.</p>
             <div class="work-card-tags">
-              <span class="work-tag">UX Research</span>
-              <span class="work-tag">Qualitative Research</span>
-              <span class="work-tag">In Progress</span>
+              <span class="work-tag">Phenomenology</span>
+              <span class="work-tag">Observation</span>
+              <span class="work-tag">Interviews</span>
+              <span class="work-tag">Vignettes</span>
             </div>
           </div>
         </div>
