@@ -32,25 +32,25 @@
    nav toggle, which sets data-theme on <html>. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg:           #0F1F1A;
+    --bg:           #0B1814;
     --text:         #CFE3D9;
     --accent:       #5BBF98;
-    --sky:          #152A23;
-    --sky-deep:     #13261F;
-    --nav-bg:       #1D4A3C;
+    --sky:          #17312A;
+    --sky-deep:     #132A23;
+    --nav-bg:       #1F4F40;
     --nav-text:     #CFE3D9;
     --muted:        rgba(207, 227, 217, 0.62);
-    --border:       rgba(207, 227, 217, 0.14);
+    --border:       rgba(207, 227, 217, 0.18);
     --heart-color:  #5BBF98;
     --chart-start:  #7C8188;
     --chart-accent: #5BBF98;
-    --card-elevated: #1F3A30;
+    --card-elevated: #21443A;
     --chip-bg:      rgba(207, 227, 217, 0.07);
     --on-accent:    #0F1F1A;
   --btn-bg:       #338068;
   --btn-text:     #FFFFFF;
   --btn-shadow:   #5BBF98;
-    --tint:         rgba(207, 227, 217, 0.06);
+    --tint:         rgba(207, 227, 217, 0.07);
     --tint-soft:    rgba(207, 227, 217, 0.04);
     --shadow-rgb:   0, 0, 0;
     --warn-text:    #FBBF24;
@@ -62,25 +62,25 @@
 }
 
 :root[data-theme="dark"] {
-  --bg:           #0F1F1A;
+  --bg:           #0B1814;
   --text:         #CFE3D9;
   --accent:       #5BBF98;
-  --sky:          #152A23;
-  --sky-deep:     #13261F;
-  --nav-bg:       #1D4A3C;
+  --sky:          #17312A;
+  --sky-deep:     #132A23;
+  --nav-bg:       #1F4F40;
   --nav-text:     #CFE3D9;
   --muted:        rgba(207, 227, 217, 0.62);
-  --border:       rgba(207, 227, 217, 0.14);
+  --border:       rgba(207, 227, 217, 0.18);
   --heart-color:  #5BBF98;
   --chart-start:  #7C8188;
   --chart-accent: #5BBF98;
-  --card-elevated: #1F3A30;
+  --card-elevated: #21443A;
   --chip-bg:      rgba(207, 227, 217, 0.07);
   --on-accent:    #0F1F1A;
   --btn-bg:       #338068;
   --btn-text:     #FFFFFF;
   --btn-shadow:   #5BBF98;
-  --tint:         rgba(207, 227, 217, 0.06);
+  --tint:         rgba(207, 227, 217, 0.07);
   --tint-soft:    rgba(207, 227, 217, 0.04);
   --shadow-rgb:   0, 0, 0;
   --warn-text:    #FBBF24;
@@ -333,3 +333,27 @@ body {
     position: static;
   }
 }
+
+/* ── Dark mode depth ─────────────────────────────────────────────
+   A faint glow at the top of the page and soft shadows on cards and
+   the nav, so surfaces read as layers instead of one flat sheet. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body {
+    background: radial-gradient(1100px 520px at 18% -8%, rgba(91, 191, 152, 0.13), transparent 62%) no-repeat, var(--bg);
+  }
+  :root:not([data-theme="light"]) .work-card { border: 1px solid var(--border); }
+  :root:not([data-theme="light"]) .work-card,
+  :root:not([data-theme="light"]) .pd-chart,
+  :root:not([data-theme="light"]) .pd-pivot,
+  :root:not([data-theme="light"]) .pd-email { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.38); }
+  :root:not([data-theme="light"]) .nav { box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35); }
+}
+:root[data-theme="dark"] body {
+  background: radial-gradient(1100px 520px at 18% -8%, rgba(91, 191, 152, 0.13), transparent 62%) no-repeat, var(--bg);
+}
+:root[data-theme="dark"] .work-card { border: 1px solid var(--border); }
+:root[data-theme="dark"] .work-card,
+:root[data-theme="dark"] .pd-chart,
+:root[data-theme="dark"] .pd-pivot,
+:root[data-theme="dark"] .pd-email { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.38); }
+:root[data-theme="dark"] .nav { box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35); }

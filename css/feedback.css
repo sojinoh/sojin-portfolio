@@ -31,6 +31,9 @@
   transition: transform 0.2s ease, background 0.2s ease;
 }
 
+.feedback-toggle { touch-action: none; }
+.feedback-toggle-wrap.dragging .feedback-toggle { cursor: grabbing; transform: scale(1.08); transition: none; }
+
 .feedback-toggle:hover {
   transform: scale(1.08);
   background: color-mix(in srgb, var(--heart-color) 32%, var(--bg));
