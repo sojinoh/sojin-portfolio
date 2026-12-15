@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="css/base.css?v=1781904300">
   <link rel="stylesheet" href="css/nav.css?v=1781768619">
   <link rel="stylesheet" href="css/cursor.css?v=1781900000">
-  <link rel="stylesheet" href="css/pages.css?v=1781905000">
+  <link rel="stylesheet" href="css/pages.css?v=1781906200">
   <link rel="stylesheet" href="css/feedback.css?v=1781903800">
 </head>
 <body>
@@ -89,7 +89,10 @@
           </div>
         </div>
       </div>
-      <div class="project-detail-desc" id="pd-desc"></div>
+      <div class="pd-body">
+        <nav class="pd-rail" id="pd-rail" aria-label="Chapters" hidden></nav>
+        <div class="project-detail-desc" id="pd-desc"></div>
+      </div>
       <div class="project-detail-footer">
         <a class="project-detail-back" href="work.html">
           <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -227,6 +230,7 @@
 
 <script src="js/cursor.js"></script>
 <script src="js/project-detail.js?v=5"></script>
+<script src="js/chapter-rail.js?v=3"></script>
 <script>
   const params = new URLSearchParams(window.location.search);
   const slug = params.get('slug');
@@ -297,6 +301,8 @@
 
     document.getElementById('project-loading').style.display = 'none';
     document.getElementById('project-detail').classList.remove('hidden');
+    // After unhiding, so the rail can measure where each chapter sits.
+    initChapterRail(pdDesc, document.getElementById('pd-rail'));
 
     const lightbox = createLightbox();
     lightbox.wireContainer(pdDesc);

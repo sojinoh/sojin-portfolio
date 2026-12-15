@@ -2685,3 +2685,55 @@ h2.timeline-title::before {
   .pd-email-body p { font-size: 1.02rem; }
   .pd-email-cite { padding: 0.35rem 1rem 0.9rem; }
 }
+
+/* ── Chapter rail ────────────────────────────────────────────────
+   Sticky list of chapter headings beside a case study. A thin line
+   runs down the left; the current chapter's segment fills in.
+   Only on wide screens; below that the content runs full width. */
+.pd-rail { display: none; }
+.project-detail-desc .pd-section { scroll-margin-top: 1.5rem; }
+
+@media (min-width: 1100px) {
+  .pd-body.has-rail {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .pd-body.has-rail .pd-rail {
+    display: block;
+    position: sticky;
+    top: 1.5rem;
+    align-self: start;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    padding-top: 0.6rem;
+  }
+}
+
+.pd-rail-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pd-rail-link {
+  display: block;
+  padding: 0.5rem 0 0.5rem 0.9rem;
+  border-left: 2px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--text);
+  opacity: 0.55;
+  text-decoration: none;
+  transition: opacity 0.2s, border-color 0.25s ease, color 0.2s;
+}
+
+.pd-rail-link:hover { opacity: 0.9; }
+
+.pd-rail-item.is-active .pd-rail-link {
+  border-left-color: var(--heart-color);
+  opacity: 1;
+  font-weight: 700;
+}
