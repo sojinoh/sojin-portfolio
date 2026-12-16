@@ -36,69 +36,69 @@
    nav toggle, which sets data-theme on <html>. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg:           #0E0E0D;
-    --text:         #F1ECE2;
-    --accent:       #A3C9A8;
-    --sky:          #191918;
-    --sky-deep:     #151514;
-    --nav-bg:       #1F1F1D;
-    --nav-bar-bg:   #1F1F1D;
-    --nav-text:     #F1ECE2;
-    --muted:        rgba(241, 236, 226, 0.62);
-    --border:       rgba(241, 236, 226, 0.12);
-    --heart-color:  #A3C9A8;
-    --chart-start:  #8A8780;
-    --chart-accent: #A3C9A8;
-    --card-elevated: #222220;
-    --chip-bg:      rgba(241, 236, 226, 0.07);
-    --on-accent:    #0E0E0D;
-  --btn-bg:       #5A8261;
+    --bg:           #0F2620;
+    --text:         #F3E9E6;
+    --accent:       #F5B5C4;
+    --sky:          #1C312B;
+    --sky-deep:     #172D27;
+    --nav-bg:       #213630;
+    --nav-bar-bg:   #213630;
+    --nav-text:     #F3E9E6;
+    --muted:        rgba(243, 233, 230, 0.65);
+    --border:       rgba(243, 233, 230, 0.13);
+    --heart-color:  #F5B5C4;
+    --chart-start:  #8C918D;
+    --chart-accent: #F5B5C4;
+    --card-elevated: #263A34;
+    --chip-bg:      rgba(243, 233, 230, 0.07);
+    --on-accent:    #0F2620;
+  --btn-bg:       #B25872;
   --btn-text:     #FFFFFF;
-  --btn-shadow:   #A3C9A8;
-  --btn-ghost-bg: color-mix(in srgb, var(--btn-bg) 22%, transparent);
-    --tint:         rgba(241, 236, 226, 0.06);
-    --tint-soft:    rgba(241, 236, 226, 0.04);
+  --btn-shadow:   #F5B5C4;
+  --btn-ghost-bg: color-mix(in srgb, var(--btn-bg) 25%, transparent);
+    --tint:         rgba(243, 233, 230, 0.06);
+    --tint-soft:    rgba(243, 233, 230, 0.04);
     --shadow-rgb:   0, 0, 0;
     --warn-text:    #FBBF24;
-    --footer-bg:    #0A0A09;
+    --footer-bg:    #0B1B16;
     --footer-link-opacity: 0.4;
     --footer-copy-opacity: 0.35;
     --error:        #F07070;
-    --highlight:    rgba(163, 201, 168, 0.22);
+    --highlight:    rgba(245, 181, 196, 0.24);
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg:           #0E0E0D;
-  --text:         #F1ECE2;
-  --accent:       #A3C9A8;
-  --sky:          #191918;
-  --sky-deep:     #151514;
-  --nav-bg:       #1F1F1D;
-  --nav-bar-bg:   #1F1F1D;
-  --nav-text:     #F1ECE2;
-  --muted:        rgba(241, 236, 226, 0.62);
-  --border:       rgba(241, 236, 226, 0.12);
-  --heart-color:  #A3C9A8;
-  --chart-start:  #8A8780;
-  --chart-accent: #A3C9A8;
-  --card-elevated: #222220;
-  --chip-bg:      rgba(241, 236, 226, 0.07);
-  --on-accent:    #0E0E0D;
-  --btn-bg:       #5A8261;
+  --bg:           #0F2620;
+  --text:         #F3E9E6;
+  --accent:       #F5B5C4;
+  --sky:          #1C312B;
+  --sky-deep:     #172D27;
+  --nav-bg:       #213630;
+  --nav-bar-bg:   #213630;
+  --nav-text:     #F3E9E6;
+  --muted:        rgba(243, 233, 230, 0.65);
+  --border:       rgba(243, 233, 230, 0.13);
+  --heart-color:  #F5B5C4;
+  --chart-start:  #8C918D;
+  --chart-accent: #F5B5C4;
+  --card-elevated: #263A34;
+  --chip-bg:      rgba(243, 233, 230, 0.07);
+  --on-accent:    #0F2620;
+  --btn-bg:       #B25872;
   --btn-text:     #FFFFFF;
-  --btn-shadow:   #A3C9A8;
-  --btn-ghost-bg: color-mix(in srgb, var(--btn-bg) 22%, transparent);
-  --tint:         rgba(241, 236, 226, 0.06);
-  --tint-soft:    rgba(241, 236, 226, 0.04);
+  --btn-shadow:   #F5B5C4;
+  --btn-ghost-bg: color-mix(in srgb, var(--btn-bg) 25%, transparent);
+  --tint:         rgba(243, 233, 230, 0.06);
+  --tint-soft:    rgba(243, 233, 230, 0.04);
   --shadow-rgb:   0, 0, 0;
   --warn-text:    #FBBF24;
-  --footer-bg:    #0A0A09;
+  --footer-bg:    #0B1B16;
   --footer-link-opacity: 0.4;
   --footer-copy-opacity: 0.35;
   --error:        #F07070;
-  --highlight:    rgba(163, 201, 168, 0.22);
+  --highlight:    rgba(245, 181, 196, 0.24);
   color-scheme: dark;
 }
 
@@ -351,7 +351,7 @@ body {
    the nav, so surfaces read as layers instead of one flat sheet. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) body {
-    background: radial-gradient(1100px 520px at 18% -8%, rgba(241, 236, 226, 0.05), transparent 62%) no-repeat, var(--bg);
+    background: radial-gradient(1100px 520px at 18% -8%, rgba(243, 233, 230, 0.05), transparent 62%) no-repeat, var(--bg);
   }
   :root:not([data-theme="light"]) .work-card { border: 1px solid var(--border); }
   :root:not([data-theme="light"]) .work-card,
@@ -362,7 +362,7 @@ body {
   :root:not([data-theme="light"]) .pd-mark { color: var(--text); }
 }
 :root[data-theme="dark"] body {
-  background: radial-gradient(1100px 520px at 18% -8%, rgba(241, 236, 226, 0.05), transparent 62%) no-repeat, var(--bg);
+  background: radial-gradient(1100px 520px at 18% -8%, rgba(243, 233, 230, 0.05), transparent 62%) no-repeat, var(--bg);
 }
 :root[data-theme="dark"] .work-card { border: 1px solid var(--border); }
 :root[data-theme="dark"] .work-card,
