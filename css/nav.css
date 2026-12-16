@@ -5,7 +5,7 @@
   padding: 1rem 3.5rem;
   position: relative;
   z-index: 10;
-  background: var(--nav-bg);
+  background: var(--nav-bar-bg);
 }
 
 .nav-inner {

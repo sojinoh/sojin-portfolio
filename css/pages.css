@@ -137,7 +137,7 @@ body { overflow-y: auto; }
 }
 
 .intro-cta-btn--ghost {
-  background: color-mix(in srgb, var(--btn-bg) 22%, transparent);
+  background: var(--btn-ghost-bg);
   border-color: transparent;
   color: var(--accent);
   box-shadow: 3px 3px 0 color-mix(in srgb, var(--btn-shadow) 35%, transparent);
@@ -235,7 +235,7 @@ h2.timeline-title::before {
   left: 50%;
   width: 100vw;
   transform: translateX(-50%);
-  background: var(--nav-bg);
+  background: var(--nav-bar-bg);
   box-shadow: 0 6px 14px -10px rgba(var(--shadow-rgb), 0.5);
   opacity: 0;
   transition: opacity 0.25s ease;
@@ -1854,7 +1854,7 @@ h2.timeline-title::before {
   flex-shrink: 0;
   width: 40px;
   border-radius: 6px;
-  background: color-mix(in srgb, var(--btn-bg) 22%, transparent);
+  background: var(--btn-ghost-bg);
   box-shadow: 3px 3px 0 color-mix(in srgb, var(--btn-shadow) 35%, transparent);
   color: var(--accent);
   text-decoration: none;
@@ -2749,4 +2749,20 @@ h2.timeline-title::before {
 /* Under "My Journey So Far" on About, tucked close to the heading */
 .about-readtime {
   margin: 0.2rem 0 0.9rem;
+}
+
+/* ── At a Glance panels in light mode ────────────────────────────
+   The panels are white on a white page in light mode, so give them a
+   thin border and soft shadow to match the boxes dark mode shows. */
+@media (min-width: 701px) and (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .glance-main .glance-section {
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba(var(--shadow-rgb), 0.07);
+  }
+}
+@media (min-width: 701px) {
+  :root[data-theme="light"] .glance-main .glance-section {
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba(var(--shadow-rgb), 0.07);
+  }
 }

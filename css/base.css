@@ -5,6 +5,7 @@
   --sky:          #F2F2F2;
   --sky-deep:     #FFFFFF;
   --nav-bg:       #FFFFFF;
+  --nav-bar-bg:   #EEEAF8;
   --nav-text:     #1A2233;
   --muted:        rgba(26, 34, 51, 0.55);
   --border:       rgba(26, 34, 51, 0.14);
@@ -17,11 +18,14 @@
   --btn-bg:       #1A2233;
   --btn-text:     #FFFFFF;
   --btn-shadow:   #9B6F9B;
+  --btn-ghost-bg: #E6E0F5;
   --tint:         rgba(26, 34, 51, 0.06);
   --tint-soft:    rgba(26, 34, 51, 0.04);
   --shadow-rgb:   26, 34, 51;
   --warn-text:    #92400E;
-  --footer-bg:    #FFFFFF;
+  --footer-bg:    #EEEAF8;
+  --footer-link-opacity: 0.75;
+  --footer-copy-opacity: 0.75;
   --error:        #CC4444;
   --highlight:    rgba(155, 111, 155, 0.28);
   color-scheme: light;
@@ -38,6 +42,7 @@
     --sky:          #191918;
     --sky-deep:     #151514;
     --nav-bg:       #1F1F1D;
+    --nav-bar-bg:   #1F1F1D;
     --nav-text:     #F1ECE2;
     --muted:        rgba(241, 236, 226, 0.62);
     --border:       rgba(241, 236, 226, 0.12);
@@ -50,11 +55,14 @@
   --btn-bg:       #5A8261;
   --btn-text:     #FFFFFF;
   --btn-shadow:   #A3C9A8;
+  --btn-ghost-bg: color-mix(in srgb, var(--btn-bg) 22%, transparent);
     --tint:         rgba(241, 236, 226, 0.06);
     --tint-soft:    rgba(241, 236, 226, 0.04);
     --shadow-rgb:   0, 0, 0;
     --warn-text:    #FBBF24;
     --footer-bg:    #0A0A09;
+    --footer-link-opacity: 0.4;
+    --footer-copy-opacity: 0.35;
     --error:        #F07070;
     --highlight:    rgba(163, 201, 168, 0.22);
     color-scheme: dark;
@@ -68,6 +76,7 @@
   --sky:          #191918;
   --sky-deep:     #151514;
   --nav-bg:       #1F1F1D;
+  --nav-bar-bg:   #1F1F1D;
   --nav-text:     #F1ECE2;
   --muted:        rgba(241, 236, 226, 0.62);
   --border:       rgba(241, 236, 226, 0.12);
@@ -80,11 +89,14 @@
   --btn-bg:       #5A8261;
   --btn-text:     #FFFFFF;
   --btn-shadow:   #A3C9A8;
+  --btn-ghost-bg: color-mix(in srgb, var(--btn-bg) 22%, transparent);
   --tint:         rgba(241, 236, 226, 0.06);
   --tint-soft:    rgba(241, 236, 226, 0.04);
   --shadow-rgb:   0, 0, 0;
   --warn-text:    #FBBF24;
   --footer-bg:    #0A0A09;
+  --footer-link-opacity: 0.4;
+  --footer-copy-opacity: 0.35;
   --error:        #F07070;
   --highlight:    rgba(163, 201, 168, 0.22);
   color-scheme: dark;
@@ -148,7 +160,7 @@ a:not([class]):hover {
 .page-footer-copy {
   font-size: 0.78rem;
   color: var(--text);
-  opacity: 0.35;
+  opacity: var(--footer-copy-opacity);
   text-transform: uppercase;
   letter-spacing: 0.1em;
 }
@@ -161,7 +173,7 @@ a:not([class]):hover {
 
 .page-social-icon {
   color: var(--text);
-  opacity: 0.4;
+  opacity: var(--footer-link-opacity);
   display: flex;
   align-items: center;
   text-decoration: none;
@@ -183,7 +195,7 @@ a:not([class]):hover {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--text);
-  opacity: 0.4;
+  opacity: var(--footer-link-opacity);
   text-decoration: none;
   background: none;
   border: none;
